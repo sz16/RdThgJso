@@ -3,10 +3,10 @@
 // @namespace    local.nhentai.helper
 // @version      1.1
 // @description  Nút Random/Page ngẫu nhiên, tự bỏ qua truyện có tag trong blacklist, stack tag đã bỏ qua, tìm tag trên ehwiki
-// @homepageURL  https://github.com/YOUR_USER/YOUR_REPO
-// @supportURL   https://github.com/YOUR_USER/YOUR_REPO/issues
-// @downloadURL  https://raw.githubusercontent.com/YOUR_USER/YOUR_REPO/main/nhentai-helper.user.js
-// @updateURL    https://raw.githubusercontent.com/YOUR_USER/YOUR_REPO/main/nhentai-helper.user.js
+// @homepageURL  https://github.com/sz16/RdThgJso
+// @supportURL   https://github.com/sz16/RdThgJso/issues
+// @downloadURL  https://raw.githubusercontent.com/sz16/RdThgJso/main/nhentai-helper.user.js
+// @updateURL    https://raw.githubusercontent.com/sz16/RdThgJso/main/nhentai-helper.user.js
 // @match        https://nhentai.net/*
 // @grant        none
 // @noframes
